@@ -1,0 +1,63 @@
+name: hydro_env
+
+channels:
+  - conda-forge
+
+dependencies:
+
+  # Python
+  - python=3.12
+
+  # Scientific computing
+  - numpy
+  - scipy
+  - pandas
+  - xarray
+  - dask
+  - bottleneck
+  - numba
+
+  # Geospatial / environmental
+  - geopandas
+  - rasterio
+  - rioxarray
+  - pyproj
+  - shapely
+  - fiona
+  - pyogrio
+  - rtree
+  - folium
+
+  # Hydrology / hydroinformatics
+  - hydroeval
+  - spotpy
+  - pymannkendall
+  - pysheds
+
+  # Environmental datasets / climate workflows
+  - netcdf4
+  - zarr
+  - h5netcdf
+  - flox
+  - cf_xarray
+
+  # Machine learning
+  - scikit-learn
+  - pytorch
+  - pytorch-lightning
+  - optuna
+
+  # Statistics / environmental analysis
+  - statsmodels
+  - pygam
+  - ruptures
+
+  # Utilities
+  - openpyxl
+  - pyyaml
+  - requests
+  - tqdm
+  - pip
+
+  - pip:
+      - pyarrow
