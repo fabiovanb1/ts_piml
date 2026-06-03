@@ -30,7 +30,6 @@ dependencies:
   - folium
 
   # Hydrology / hydroinformatics
-  - hydroeval
   - spotpy
   - pymannkendall
   - pysheds
