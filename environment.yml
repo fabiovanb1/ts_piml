@@ -2,6 +2,7 @@ name: hydro_env
 
 channels:
   - conda-forge
+  - pytorch
 
 dependencies:
 
@@ -61,3 +62,4 @@ dependencies:
 
   - pip:
       - pyarrow
+      - hydroeval
