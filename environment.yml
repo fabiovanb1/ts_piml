@@ -8,6 +8,7 @@ dependencies:
 
   # Python
   - python=3.12
+  - ipykernel
 
   # Scientific computing
   - numpy
