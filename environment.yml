@@ -1,4 +1,4 @@
-name: hydro_env
+name: hydro_mod_env
 
 channels:
   - conda-forge
