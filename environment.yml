@@ -63,3 +63,4 @@ dependencies:
   - pip:
       - pyarrow
       - hydroeval
+      - pinnstorch
