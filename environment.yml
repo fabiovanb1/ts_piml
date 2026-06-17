@@ -7,7 +7,7 @@ channels:
 dependencies:
 
   # Python
-  - python=3.9
+  - python=3.10
   - ipykernel
 
   # Scientific computing
@@ -16,42 +16,20 @@ dependencies:
   - pandas
   - xarray
   - dask
-  - bottleneck
   - numba
 
-  # Geospatial / environmental
-  - geopandas
-  - rasterio
-  - rioxarray
-  - pyproj
-  - shapely
-  - fiona
-  - pyogrio
-  - rtree
-  - folium
-
-  # Hydrology / hydroinformatics
-  - spotpy
-  - pymannkendall
-  - pysheds
-
-  # Environmental datasets / climate workflows
+  # Data formats
   - netcdf4
   - zarr
   - h5netcdf
-  - flox
-  - cf_xarray
 
   # Machine learning
-  - scikit-learn
   - pytorch
-  - pytorch-lightning
+  - scikit-learn
   - optuna
 
-  # Statistics / environmental analysis
+  # Statistics
   - statsmodels
-  - pygam
-  - ruptures
 
   # Utilities
   - openpyxl
@@ -66,3 +44,4 @@ dependencies:
       - pinnstorch
       - lightning
       - hydra-core
+      - spotpy
