@@ -3,5 +3,5 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 .venv
-data/raw/
+data/raw/MLP_data
 .vscode
