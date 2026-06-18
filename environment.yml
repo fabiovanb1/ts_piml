@@ -33,6 +33,7 @@ dependencies:
 
   # Utilities
   - openpyxl
+  - matplotlib
   - pyyaml
   - requests
   - tqdm
