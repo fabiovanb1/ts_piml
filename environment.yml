@@ -7,7 +7,7 @@ channels:
 dependencies:
 
   # Python
-  - python=3.10
+  - python=3.9
   - ipykernel
 
   # Scientific computing
@@ -45,3 +45,4 @@ dependencies:
       - lightning
       - hydra-core
       - spotpy
+      - PyDOE3
