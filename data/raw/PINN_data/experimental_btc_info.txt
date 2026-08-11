@@ -1,0 +1,45 @@
+Country 	River Name 	Number of experimental BTCs 	Discharge range (m3/s) 
+USA 	Antietam creek 	20 	1.16 - 12.74 
+USA 	Moncay River 	20 	3.06 - 22.09 
+USA 	Conococheague Creek 	16 	2.58 - 30.58 
+USA 	Chattahoochee River 	11 	107.60 - 179.53 
+USA 	Salt Creek 	5 	2.46 - 3.23 
+USA 	Difficult Run 	3 	0.95 - 1.13 
+USA 	Bear Creek 	3 	10.19 - 10.51 
+USA 	Little Piney Creek 	4 	1.38 - 1.64 
+USA 	Bayau Anacoco 	4 	2.01 - 2.71 
+USA 	Comite River 	5 	0.76 - 1.13 
+USA 	Bayou Bartholomew 	4 	4.11 - 8.10 
+USA 	Amite River 	4 	5.66 - 9.91 
+USA 	Tickfau River 	4 	1.87 - 2.92 
+USA 	Tangipohoa River 	14 	3.45 - 18.69 
+USA 	Red River 	16 	107.60 - 251.74 
+USA 	Sabine River 	21 	0.48 - 433.25 
+USA 	Mississippi River 	12 	6.82 - 6824.35 
+USA 	Wind/Bighorn River 	14 	54.93 - 254.85 
+USA 	Copper creek 	24 	0.91 - 8.72 
+USA 	Clinch River 	24 	5.07 - 110.15 
+USA 	Powell River 	6 	3.88 - 4.56 
+USA 	Coachella Canal 	6 	25.06 - 25.80 
+USA 	Missouri River 	4 	883.48 - 976.93 
+USA 	Bull Trout 	3 	0.28 - 0.33 
+USA 	Indian Creek 	2 	0.01 
+USA 	Lookout Creek 	3 	0.03 - 0.31 
+USA 	Middle Fork 	1 	0.2 
+USA 	Shane 	4 	0.02 - 0.04 
+USA 	State 	4 	0.06 - 0.07 
+USA 	Walton 	3 	0.01 - 0.05 
+USA/VA 	Sively 3 	1 	0.0014 
+USA 	Stringer Creek 	82 	0.0016-0.02 
+USA 	Tundra streams, on north slope of Brooks Range 	4 	0.26 - 0.34 
+USA 	Salmon River 	20 	0.25 
+USA 	Smiley Creek 	29 	0.63 - 0.67 
+USA 	Titicus River 	2 	0.1 
+USA 	Tremper Kill 	2 	1.87 
+USA 	Trout Creek 	2 	0.35 
+USA 	West Brook Delaware River 	2 	0.58 
+USA 	Muscoot River 	4 	0.63 - 0.67 
+USA 	Haviland Hollow Br. 	2 	0.47 
+USA 	EBR. Delware R. 	2 	2.99 
+USA 	Cross River 	2 	0.53 
+USA 	Neversink River 	2 	5.71 
