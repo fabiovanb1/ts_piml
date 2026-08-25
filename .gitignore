@@ -5,4 +5,5 @@ __pycache__/
 .venv
 data/raw/MLP_data
 data/raw/Figures
+data/raw/TIERRAS_DB
 .vscode
