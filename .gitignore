@@ -6,4 +6,7 @@ __pycache__/
 data/raw/MLP_data
 data/raw/Figures
 data/raw/TIERRAS_DB
+data/raw/PRISM
+datos
+cache
 .vscode
