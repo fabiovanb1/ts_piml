@@ -41,6 +41,8 @@ dependencies:
 
   - pip:
       - pyarrow
+      - rasterio
+      - pysheds
       - hydroeval
       - lightning
       - spotpy

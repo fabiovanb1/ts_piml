@@ -8,6 +8,7 @@ data/raw/Figures
 data/raw/TIERRAS_DB
 data/raw/PRISM
 data/raw/DEM
+data/processed\salida
 data/processed/salida/cuencas
 datos
 cache
